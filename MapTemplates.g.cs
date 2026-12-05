@@ -262,5 +262,7 @@ public static class VfxIds
 
 public static class WaterProfileIds
 {
+	public const string WaterShallow = "water_shallow";
+	public const string WaterDeep = "water_deep";
 }
 

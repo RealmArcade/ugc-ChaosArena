@@ -200,6 +200,17 @@
           "description": "The south edge of the area the camera may pan to.",
           "x-realm-derived": "cameraBoundsBottom"
         },
+        "GrassVisibilityRange": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "GrassVisibilityRange",
+          "description": "How far from the camera grass is still drawn. An open meadow reads well further out than a map walled in by cliffs.",
+          "minimum": 0,
+          "maximum": 640,
+          "x-realm-unit": "m"
+        },
         "LoadingImage": {
           "type": [
             "string",
@@ -345,19 +356,6 @@
                 "type": "string",
                 "title": "Faction",
                 "description": "The faction the slot plays, which decides which templates it may train."
-              },
-              "Controller": {
-                "type": "string",
-                "title": "Controller",
-                "description": "Whether the slot is taken by a person or played by the computer."
-              },
-              "AiType": {
-                "type": [
-                  "string",
-                  "null"
-                ],
-                "title": "AiType",
-                "description": "Which computer player personality fills the slot when it is played by the computer."
               },
               "StartLocation": {
                 "type": [
@@ -5933,6 +5931,14 @@
             "description": "How deep the water has to be for the shoreline foam to have faded away.",
             "x-realm-unit": "m"
           },
+          "ShoreFoamReach": {
+            "type": "number",
+            "title": "ShoreFoamReach",
+            "description": "How far from the shoreline the foam reaches before it has faded away.",
+            "minimum": 0,
+            "maximum": 128,
+            "x-realm-unit": "m"
+          },
           "WaveSpeed": {
             "type": "number",
             "title": "WaveSpeed",
@@ -6056,6 +6062,11 @@
             "type": "number",
             "title": "SubsurfaceStrength",
             "description": "How strongly light takes on the subsurface colour as it passes through the water."
+          },
+          "UseSurfacePattern": {
+            "type": "boolean",
+            "title": "UseSurfacePattern",
+            "description": "Whether the surface is broken up with the animated surface pattern, which gives any liquid its swell, ripple and sheen instead of the plain wave function alone. On unless turned off. The pattern carries no palette of its own: it shades between this profile's shallow and deep colours, so a sea, lava, acid or a geothermal spring each keep their own look."
           },
           "UseDetailTexture": {
             "type": "boolean",
@@ -6746,6 +6757,18 @@
             "description": "The colour the distance fog fades the horizon into.",
             "x-realm-control": "color"
           },
+          "SkyHorizonColorHex": {
+            "type": "string",
+            "title": "SkyHorizonColorHex",
+            "description": "The colour of the sky at the horizon where the map has no skybox.",
+            "x-realm-control": "color"
+          },
+          "SkyZenithColorHex": {
+            "type": "string",
+            "title": "SkyZenithColorHex",
+            "description": "The colour of the sky straight overhead where the map has no skybox.",
+            "x-realm-control": "color"
+          },
           "SsaoEnabled": {
             "type": "boolean",
             "title": "SsaoEnabled",
@@ -6919,6 +6942,14 @@
             "type": "number",
             "title": "NormalScale",
             "description": "How strongly the texture's normal map bends the light on the ground."
+          },
+          "GrassBladeHeight": {
+            "type": "number",
+            "title": "GrassBladeHeight",
+            "description": "Maximum height of grass tufts drawn above this swatch. Zero leaves the surface bare.",
+            "minimum": 0,
+            "maximum": 1.5,
+            "x-realm-unit": "m"
           },
           "HeightScale": {
             "type": "number",
