@@ -124,17 +124,22 @@ public partial class MapScript
 
     private bool HasHeroRerollCandidate(int playerIndex) => GetHeroRerollCandidates(playerIndex).Count > 0;
 
-    private bool TryGetSwapTarget(UnitId caster, Vector3 targetPosition, int playerIndex, out UnitId target)
+    private bool TryGetSwapTarget(UnitId caster, UnitId aimedTarget, Vector3 targetPosition, int playerIndex, out UnitId target)
     {
         target = UnitId.Invalid;
+
+        // The swap is aimed at a tile, so the entity under the cursor is the player's choice and wins over proximity.
+        if (IsSwapCandidate(caster, aimedTarget, playerIndex))
+        {
+            target = aimedTarget;
+            return true;
+        }
+
         float nearestDistanceSquared = float.MaxValue;
 
         foreach (UnitId candidate in _api.GetUnitsInRadius(targetPosition, SwapTargetSearchRadius))
         {
-            if (!candidate.IsValid || candidate.Player != playerIndex)
-                continue;
-
-            if (candidate.UniqueId == caster.UniqueId || !tileStatesByUnitId.ContainsKey(candidate.UniqueId))
+            if (!IsSwapCandidate(caster, candidate, playerIndex))
                 continue;
 
             float distanceSquared = Vector3.DistanceSquared(candidate.Position, targetPosition);
@@ -147,6 +152,12 @@ public partial class MapScript
 
         return target.IsValid;
     }
+
+    private bool IsSwapCandidate(UnitId caster, UnitId candidate, int playerIndex) =>
+        candidate.IsValid
+        && candidate.Player == playerIndex
+        && candidate.UniqueId != caster.UniqueId
+        && tileStatesByUnitId.ContainsKey(candidate.UniqueId);
 
     private void RefreshPlayerTileAbilities(int playerIndex)
     {

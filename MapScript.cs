@@ -1835,7 +1835,7 @@ public partial class MapScript : IWasmModule, ILobbyScript
             if (playerState.Builder.IsValid && !playerState.Builder.IsDead)
             {
                 var builder = playerState.Builder;
-                builder.Experience += 15f;
+                builder.Experience += 15;
             }
         }
     }
@@ -1891,7 +1891,7 @@ public partial class MapScript : IWasmModule, ILobbyScript
         }
     }
 
-    private void HandleSpellCast(UnitId caster, string spellId, Vector3 targetPosition)
+    private void HandleSpellCast(UnitId caster, string spellId, Vector3 targetPosition, UnitId target)
     {
         if (!caster.IsValid)
             return;
@@ -1962,7 +1962,7 @@ public partial class MapScript : IWasmModule, ILobbyScript
             if (!tileStatesByUnitId.TryGetValue(caster.UniqueId, out TileState? casterState) || casterState.Kind != TileKind.Hero)
                 return;
 
-            if (!TryGetSwapTarget(caster, targetPosition, playerIndex, out UnitId swapTarget))
+            if (!TryGetSwapTarget(caster, target, targetPosition, playerIndex, out UnitId swapTarget))
             {
                 player.SendMessage("Select another of your own tiles to swap with.");
             }
