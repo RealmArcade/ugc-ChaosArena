@@ -1,6 +1,6 @@
 {
   "MapName": "Chaos Arena",
-  "Author": "speige",
+  "Author": "Realm",
   "Version": "1.0.0",
   "Description": "Chaos Arena is a twelve-player auto-battler. Every player drafts nine heroes onto their board. Each location has a pre-defined loadout including a hero level, an inventory item, and an elemental power (Earth, Water, Fire). The board periodically sends out a wave of clones that marches to a rival's base or the arena centre. Snipe last hits with your Avatar's ability (and heal your soldiers to deny others' last hits). Spend gold and wood on upgrades. Use stone to reroll drafted heroes. Sudden death starts at 25:00, last player with a surviving soldier wins.",
   "Tags": [
@@ -923,24 +923,24 @@
       ".gitignore": "a37fd08b342aa46e733a0072320ff737cecd240644a8dead1ffcdced48b0756a",
       "AGENTS.md": "c76920c0a65a28cf41a048d8176cbc6a00586d8a3eabe8f9277d595071e28bf8",
       "Attribution_SourceMapAttribute.cs": "3b1e37e546f2b74e8d42baf0dbc3b82301dc1931a0cb82e6e86e79d7e497a4dc",
-      "authority.pid": "164bcf154b8def7fc14e643a3ac1da9294b9247b3b09605a5493efd4adbaab00",
+      "authority.pid": "9e243ae8d84d93b87d97c5a20e308ee2fa86401a46e69cb6e6c338b25aaffde3",
       "Directory.Build.targets": "7424a53a847319e9ea56b8b31bc476b685d84b940eabfaa3a17ef2fa9bfe20b3",
-      "LICENSE.md": "7213c1d0da29ef85f77517ce785b1a2815c6363645929816f6f272e5e55282bb",
+      "LICENSE.md": "c189eb3b9c9bf382f3b89840846f08f8b4f05e9a468905d2ede4975ad6b02239",
       "MapScript.AvatarAbilities.cs": "63121d88cb33f389c9a178b402256483f7e4986fecd15726f3278248729fdbff",
       "MapScript.cs": "47de643c04c78d60d42c163663ed264e67feb0d083869abb59722474480fe077",
       "MapScript.csproj": "6f81d7cd9fdc555782deb3757fbecfa3f520132faf8b58bd28a831bce7863bb3",
-      "MapScript.debug.json": "f96476c7b195e514719991c92fe3081814e28c734919707860fa41566b2e40ee",
+      "MapScript.debug.json": "8bd6c11d478f893473787be489aeb285c7cbbf23900b104f2cdf314b40503f12",
       "MapScript.Elixirs.cs": "34391c0116207c590eb3abc4f0e2ad98235cfa2393c64c34dcf062fa80c104ea",
       "MapScript.Instructions.cs": "ec22700ee324b3cdb3d5050e1495c872a40f6cb92e2e925ff4c377255fb5d929",
       "MapScript.Lobby.cs": "0a8a34f7eb4fad883028439a43141ec69ad382e5122babb380611da9822f7a9b",
       "MapScript.Match.cs": "c2d0715eeffe0ef0e839c9a402c75aa19f1e29b0382fe3f6f98ed22eda47dd77",
       "MapScript.Rerolls.cs": "2667fe841ea480461f62db0cd371cb25a17c2a55e2f9a7c1dce39ed0584332e6",
       "MapScript.slnx": "6b5b77b660653b5cd34350fe244e9f2a3e7e344cf23d7efc339e451480582f3d",
-      "metadata.json": "7ea0d4362c0ce708347e1b8f873789f0148636f9dae15c5b8a7d0497a2342db2",
+      "metadata.json": "38a15bb9e75849bb445b7c260ed990b022e1da671f182135afff15733389afa7",
       "NuGet.config": "2211ce92e32f9c93bc98f9172c70cae0d41e5fe750e3a28a245eb754e6c3a389",
       "realm_lldb.py": "7bf6a52ff2e498d2d2bcb2c9c90f4e3441b22b98b95666930820184ad848c4ea",
-      "terrain.json": "f81bbcea10d63c921297584ce092df2e8a81b5a17c4694a31d15a5a04e2b8e9c",
-      "terrain_cliff_splat_indices.exr": "91a88ac65029f1698e691a59a7fd61d9044d9b943aede877f8200d6be06e125a",
+      "terrain.json": "a474c40c04d5fca48eac0e54373bb84b080eef0e299149353664302a428ca8a6",
+      "terrain_cliff_splat_indices.exr": "42f6840245cd45e9b69a0ba672fdc9209c37fbe98cc57afa5c52fc5e1432b61c",
       "terrain_cliff_splat_weights.exr": "023e1747171ae01afcba0d4337bb3f9377f5957e12c8c95f349d6e3c5950425d",
       "terrain_heights.exr": "f8b4e16b39f9986c5b2d24babd98b746c513331d40b23a363b7bb498b6de67e6",
       "terrain_pathing.png": "2c69b337fdcd5496ad8bbd726e01afbce1fb3e910e2fdc36e351341074bb3d5c",
@@ -972,8 +972,8 @@
       ".agent/skills/skill-assign-asset/SKILL.md": "5ca270e410943f32dd99d6c078b6648196b27a78659204c4f19fb2bf5fa3716c",
       ".agent/skills/skill-translate-map/SKILL.md": "d3c499ee4dc4868d7519dc670f010fd8186c5c5c102c927d409bd259b5330966",
       ".agent/skills/skill-translate-map/verify_keys.py": "b9722cb8810984214a93a9e3474117aa568356548fe6aae9be1aeaf82a5ae479",
-      "bin/script/authority.pid": "164bcf154b8def7fc14e643a3ac1da9294b9247b3b09605a5493efd4adbaab00",
-      "bin/script/MapScript.debug.json": "f96476c7b195e514719991c92fe3081814e28c734919707860fa41566b2e40ee"
+      "bin/script/authority.pid": "9e243ae8d84d93b87d97c5a20e308ee2fa86401a46e69cb6e6c338b25aaffde3",
+      "bin/script/MapScript.debug.json": "8bd6c11d478f893473787be489aeb285c7cbbf23900b104f2cdf314b40503f12"
     }
   }
 }

@@ -104,5 +104,54 @@
       "MaxZ": -50
     }
   ],
-  "SpawnAnchors": []
+  "SpawnAnchors": [
+    {
+      "Player": 1,
+      "CoordinateName": "PlayerStart1"
+    },
+    {
+      "Player": 2,
+      "CoordinateName": "PlayerStart2"
+    },
+    {
+      "Player": 3,
+      "CoordinateName": "PlayerStart3"
+    },
+    {
+      "Player": 4,
+      "CoordinateName": "PlayerStart4"
+    },
+    {
+      "Player": 5,
+      "CoordinateName": "PlayerStart5"
+    },
+    {
+      "Player": 6,
+      "CoordinateName": "PlayerStart6"
+    },
+    {
+      "Player": 7,
+      "CoordinateName": "PlayerStart7"
+    },
+    {
+      "Player": 8,
+      "CoordinateName": "PlayerStart8"
+    },
+    {
+      "Player": 9,
+      "CoordinateName": "PlayerStart9"
+    },
+    {
+      "Player": 10,
+      "CoordinateName": "PlayerStart10"
+    },
+    {
+      "Player": 11,
+      "CoordinateName": "PlayerStart11"
+    },
+    {
+      "Player": 12,
+      "CoordinateName": "PlayerStart12"
+    }
+  ]
 }
