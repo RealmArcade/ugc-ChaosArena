@@ -6,3 +6,4 @@ realm_lldb.py
 *.pdb
 MapScript.debug.json
 authority.pid
+__pycache__/

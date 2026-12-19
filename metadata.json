@@ -22,8 +22,8 @@
     "CameraBoundsRight": 127,
     "CameraBoundsTop": -127,
     "CameraBoundsBottom": 157,
-    "SkyboxPath": null,
-    "GrassVisibilityRange": null,
+    "SkyboxPath": "Assets/skyboxes/jade_shrine.rtex",
+    "GrassVisibilityRange": 320,
     "LoadingImage": null,
     "LoadingMusic": null,
     "LoadingTitle": null,
@@ -38,7 +38,8 @@
       "Auto Battler",
       "Free For All",
       "PvP",
-      "12 Players"
+      "12 Players",
+      "Tower Defense"
     ],
     "MapType": null,
     "TestAiPlayerCount": 11,
@@ -15553,6 +15554,5 @@
   },
   "gdshader": {},
   "Attributions": [],
-  "EngineVersion": "0.0.1_Pre-Alpha",
-  "author_key": "gEd1uCn3Ue5tJefTeXKmBpekxIMEkdTidStJLp/hMFY="
+  "EngineVersion": "0.0.1_Pre-Alpha"
 }
