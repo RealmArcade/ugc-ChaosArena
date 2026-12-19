@@ -32,8 +32,6 @@
     "HowToPlayObjective": "Draft heroes to fill your board. A wave of clones leaves each board periodically, fighting towards the arena centre. At sudden death waves stop spawning, own the last surviving unit to win.",
     "Version": "1.0.0",
     "Changelog": null,
-    "PlayerSlots": null,
-    "Teams": null,
     "Tags": [
       "Auto Battler",
       "Free For All",
@@ -15553,6 +15551,9 @@
     }
   },
   "gdshader": {},
+  "Contributors": [
+    "speige"
+  ],
   "Attributions": [],
-  "EngineVersion": "0.0.1_Pre-Alpha"
+  "EngineVersion": "0.0.1_Alpha"
 }
